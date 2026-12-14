@@ -10,7 +10,7 @@ publicaciones (crear, editar y eliminar), con rutas, formularios validados y hoo
 
 | Recurso | URL |
 |---|---|
-| Aplicación en producción (Vercel) | _Pendiente: agregar cuando se despliegue_ |
+| Aplicación en producción (Vercel) | https://single-page-application-seven.vercel.app/ |
 | Repositorio GitHub | https://github.com/NelsonAlmendares/Single_Page_Application |
 
 ## Objetivo académico
@@ -194,7 +194,7 @@ Ejecutadas localmente el 2026-12-13 (Node 22.15.0, Windows 11, Chrome) sobre `np
 | T20 | `npm run preview` y consola | ✅ Sin errores de la aplicación en consola |
 | T22 | Recargar tras CRUD | ✅ Vuelve a los datos originales (política documentada) |
 | T14 | Sin publicaciones | ⚠️ Probado solo por código (todos los usuarios de la API tienen posts; puede reproducirse eliminando las 10 publicaciones de un usuario) |
-| T21 | URL desplegada y recarga de rutas profundas | ⏳ Pendiente: requiere el despliegue en Vercel |
+| T21 | URL desplegada y recarga de rutas profundas | ✅ `/users/1`, `/posts` y rutas inexistentes responden 200 en Vercel; app funcional sin errores de consola |
 
 Para simular errores: DevTools → Network → «Offline» (o bloquear `jsonplaceholder.typicode.com`) y
 navegar a Usuarios o Publicaciones; luego quitar el bloqueo y pulsar «Reintentar».
